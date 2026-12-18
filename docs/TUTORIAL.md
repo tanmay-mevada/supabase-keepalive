@@ -1,3 +1,4 @@
+
 # Tutorial
 
 > Keep your Supabase free tier project alive using GitHub Actions.
@@ -62,7 +63,7 @@ Add these two secrets:
 | Secret Name | Value |
 |---|---|
 | `SUPABASE_URL` | Your Supabase project URL |
-| `SUPABASE_ANON_KEY` | Your anon / public key |
+| `SUPABASE_PUBLISHABLE_KEY` | Your publishable key (`sb_publishable_...`) |
 
 ![Add secret](images/add-secret.png)
 
@@ -73,10 +74,12 @@ Copy the `Project URL` → paste as `SUPABASE_URL`
 
 ![Project URL](images/project-url.png)
 
-Go to your Supabase project → **Settings → API**
-Copy the `anon / public` key → paste as `SUPABASE_ANON_KEY`
+Go to your Supabase project → **Settings → API Keys → Publishable and secret API keys**
+Copy the `Publishable key` (`sb_publishable_...`) → paste as `SUPABASE_PUBLISHABLE_KEY`
 
-![Anon key](images/anon-key.png)
+![Publishable key](images/publishable-key.png)
+
+> **Important:** Use the publishable key (`sb_publishable_...`), not the legacy `anon / public` key or the secret key (`sb_secret_...`).
 
 ---
 
